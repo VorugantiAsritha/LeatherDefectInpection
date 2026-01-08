@@ -1,0 +1,13 @@
+to run jupyter notebook open anaconda prompt and run the following commands
+---------------------------------------------------------------------------------------
+conda activate project
+cd C:\Users\asmit\Desktop\project\LeatherDefectDetection_Update
+jupyter notebook
+
+to run flask app open anaconda prompt and run the following commands
+-------------------------------------------------------------------------
+conda activate project
+cd C:\Users\asmit\Desktop\project\LeatherDefectDetection_Update\FlaskApp
+python app.py
+
+open browser and run the following url (127.0.0.1:5000)

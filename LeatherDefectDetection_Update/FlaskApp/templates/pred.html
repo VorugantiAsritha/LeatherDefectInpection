@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Leather Defect Detection using Deep Learning</title>
+        <link href="https://fonts.googleapis.com/css?family=Lobster+Two" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Condensed:400,400i,700" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Concert+One" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Ubuntu&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}"/>
+    </head>
+
+    <header>
+            <nav>
+              <div class="nav-bg"></div>
+              <ul>
+                <li><a href="/"><img src="{{ url_for('static', filename='images/icon.png') }}" height=40px width=40px alt="neuralBlack"/> <p>Leather Defect Detection</p></a></li>
+              </ul>
+            </nav>
+    </header>
+
+    <body align="center">
+        <br/><br/><br/><br/><br/>
+        <img src="{{ url_for('static', filename='images/' + f_name) }}"> <br/>
+        <p>{{ pred }}</p>
+        <button type="button" id="goHome"><a href="/" style="text-decoration: None; color: white;">Go home</a></button>
+    </body>
+
+</html>
